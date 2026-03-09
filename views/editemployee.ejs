@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <%- include('partials/navbar') %>
+
+<div class="container mt-5">
+  <form action="/employee/edit/<%= employee.employeeid %>" method="POST">
+    <input name="employeeName" class="form-control mb-2" value="<%= employee.employeeName %>">
+    <input name="employeeDesignation" class="form-control mb-2" value="<%= employee.employeeDesignation %>">
+    <input name="employeeLocation" class="form-control mb-2" value="<%= employee.employeeLocation %>">
+    <input name="salary" type="number" class="form-control mb-2" value="<%= employee.salary %>">
+    <button class="btn btn-primary w-100">Update Employee</button>
+  </form>
+</div>
+
+</body>
+</html>
